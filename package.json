@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@react-native-firebase/app": "^23.8.6",
+    "@react-native-firebase/firestore": "^23.8.6",
+    "@react-navigation/bottom-tabs": "^7.14.0",
+    "firebase": "^12.9.0",
+    "react-native-linear-gradient": "^2.8.3"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "^20.1.2"
+  }
+}
